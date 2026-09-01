@@ -11,7 +11,7 @@ app.set("trust proxy", 1);
 // ✅ CORS first
 app.use(
   cors({
-    origin: "https://assistdesk-raenest.vercel.app",
+    origin: "https://raenest-desk.vercel.app",
     methods: ["GET", "POST", "OPTIONS"],
     allowedHeaders: ["Content-Type"],
     credentials: true,
